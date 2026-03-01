@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722346481051",
+    "project_id": "formsapp-cef59",
+    "storage_bucket": "formsapp-cef59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722346481051:android:94e5a8633fc003447b3d3e",
+        "android_client_info": {
+          "package_name": "com.example.forms_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEenxgB1kjPDbIshWwyYxRXmQ2wQxN_y4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

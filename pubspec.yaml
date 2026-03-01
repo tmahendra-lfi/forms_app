@@ -1,0 +1,31 @@
+name: enterprise_forms_app
+description: Enterprise Forms App with Firebase Auth and Local SQLite Storage
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  go_router: ^13.2.0
+  firebase_core: ^3.1.0
+  firebase_auth: ^5.1.0
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+  get_it: ^7.7.0
+  fpdart: ^1.1.0
+  logger: ^2.4.0
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
